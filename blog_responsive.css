@@ -5,7 +5,7 @@
 @media (max-width: 1200px) {
 
     .blog-hero {
-
+margin-top: 10px;
         padding: 85px 4% 45px;
 
     }
@@ -60,7 +60,7 @@
 @media (max-width: 900px) {
 
     .blog-hero {
-
+margin-top: 10px;
         padding: 80px 5% 45px;
 
     }
@@ -151,7 +151,7 @@
 @media (max-width: 650px) {
 
     .blog-hero {
-
+margin-top: 10px;
         padding: 70px 5% 35px;
 
     }
@@ -238,7 +238,7 @@
 @media (max-width: 480px) {
 
     .blog-hero {
-
+margin-top: 10px;
         padding: 65px 20px 30px;
 
     }
@@ -399,7 +399,7 @@
 @media (max-width: 360px) {
 
     .blog-hero {
-
+        margin-top: 10px;
         padding: 55px 15px 25px;
 
     }
